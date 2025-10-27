@@ -1,0 +1,11 @@
+{
+    "id": "com.kokoo.custom",
+    "name": "Mattermost Custom Plugin",
+    "description": "Custom plugin in Mattermost.",
+    "version": "0.0.1",
+    "min_server_version": "8.0.0",
+    "webapp": {
+      "bundle_path": "webapp/dist/main.js"
+    }
+  }
+  

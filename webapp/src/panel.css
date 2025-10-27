@@ -1,0 +1,12 @@
+/* 패널 기본 */
+.mm-panel {
+    padding: 16px;
+}
+
+.mm-panel h2 {
+    margin: 0 0 12px;
+}
+
+.mm-panel p {
+    margin: 0 0 16px;
+}
